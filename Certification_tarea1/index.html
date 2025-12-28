@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Survey Form</title>
+</head>
+
+<body>
+    <main>
+        <h1 id="title">Work Survey</h1>
+        <p id="description">Please complete this brief form with your information.</p>
+
+        <form id="survey-form">
+            <div>
+                <label id="name-label" for="name">Name</label>
+                <input id="name" type="text" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div>
+                <label id="email-label" for="email">email</label>
+                <input id="email" type="email" name="email" placeholder="ejemplo@webCom.com" required />
+            </div>
+
+            <div>
+                <label id="number-label" for="number">Age (25–70)</label>
+                <input id="number" type="number" name="age" placeholder="Enter your age" min="25" max="70" />
+            </div>
+
+
+            <div>
+                <label for="dropdown">How did you hear about us?</label>
+                <select id="dropdown" name="how_found">
+                    <option value="internet">Friend / Recommendation</option>
+                    <option value="amigo">Internet / Social media</option>
+                    <option value="otro">Advertising / Conferences</option>
+                </select>
+
+            </div>
+
+
+
+            <fieldset>
+                <legend>How many years of experience do you have in this work area?</legend>
+                <label>
+                    <input type="radio" name="recommend" value="si" /> menos de 5
+                </label>
+                <label>
+                    <input type="radio" name="recommend" value="no" /> entre 5/10
+                </label>
+                <label>
+                    <input type="radio" name="recommend" value="talvez" /> más de 10
+                </label>
+            </fieldset>
+
+
+            <fieldset>
+                <legend>Work interests (check all that apply)</legend>
+                <label>
+                    <input type="checkbox" name="interests" value="tecnologia" /> fullStack
+                </label>
+                <label>
+                    <input type="checkbox" name="interests" value="arte" /> back-end
+                </label>
+                <label>
+                    <input type="checkbox" name="interests" value="deportes" /> front-end
+                </label>
+            </fieldset>
+
+            <div>
+                <label for="comments">Additional comments</label>
+                <textarea id="comments" name="comments" placeholder="Write your comments here..."></textarea>
+            </div>
+
+            <div>
+                <button id="submit" type="submit">Submit</button>
+            </div>
+
+        </form>
+    </main>
+</body>
+
+</html>

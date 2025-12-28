@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Native Documentation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+   
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <header>React Native Documentation</header>
+        <a href="#Introduction_to_React_Native" class="nav-link">Introduction to React Native</a>
+        <a href="#Core_Components" class="nav-link">Core Components</a>
+        <a href="#Props_and_State" class="nav-link">Props and State</a>
+        <a href="#Styling_in_React_Native" class="nav-link">Styling in React Native</a>
+        <a href="#Navigation" class="nav-link">Navigation</a>
+        <a href="#Using_APIs" class="nav-link">Using APIs</a>
+    </nav>
+
+    <!-- MAIN DOC -->
+    <main id="main-doc">
+
+        <!-- 1 -->
+        <section class="main-section" id="Introduction_to_React_Native">
+            <header>Introduction to React Native</header>
+
+            <p>React Native is a framework created by Meta for building mobile apps using JavaScript and React.</p>
+            <p>It allows developers to create fully native mobile applications for iOS and Android.</p>
+            <p>Unlike web apps, React Native renders native components instead of HTML.</p>
+
+            <code>npx react-native init MyApp</code>
+            <p>This command creates a new React Native project.</p>
+
+            <ul>
+                <li>Build native apps</li>
+                <li>Cross-platform development</li>
+                <li>Uses JavaScript</li>
+            </ul>
+        </section>
+
+        <!-- 2 -->
+        <section class="main-section" id="Core_Components">
+            <header>Core Components</header>
+
+            <p>React Native includes pre-built components for building interfaces quickly.</p>
+            <p>Common core components include Text, View, ScrollView and Image.</p>
+
+            <code>&lt;Text&gt;Hello World&lt;/Text&gt;</code>
+            <code>&lt;View&gt;&lt;/View&gt;</code>
+
+            <ul>
+                <li>View</li>
+                <li>Text</li>
+                <li>TextInput</li>
+            </ul>
+
+            <p>These basic components are used as building blocks.</p>
+        </section>
+
+        <!-- 3 -->
+        <section class="main-section" id="Props_and_State">
+            <header>Props and State</header>
+
+            <p>Props allow data to flow from parent to child components.</p>
+            <p>State is used to manage internal data that changes over time.</p>
+
+            <code>const Example = (props) =&gt; &lt;Text&gt;{props.name}&lt;/Text&gt;</code>
+            <code>const [count, setCount] = useState(0);</code>
+
+            <p>React Native follows the same concept as React for handling component data.</p>
+
+            <ul>
+                <li>Props are read-only</li>
+                <li>State can change</li>
+            </ul>
+        </section>
+
+        <!-- 4 -->
+        <section class="main-section" id="Styling_in_React_Native">
+            <header>Styling in React Native</header>
+
+            <p>React Native uses the StyleSheet API for styling components.</p>
+            <p>Styles look similar to CSS but are written in JavaScript objects.</p>
+
+            <code>
+{`const styles = StyleSheet.create({
+    container: { padding: 20 }
+});`}
+            </code>
+
+            <p>Flexbox is used for layout by default.</p>
+
+            <ul>
+                <li>StyleSheet API</li>
+                <li>Flexbox layout</li>
+                <li>Platform-specific styles</li>
+            </ul>
+        </section>
+
+        <!-- 5 -->
+        <section class="main-section" id="Navigation">
+            <header>Navigation</header>
+
+            <p>Navigation in React Native is usually handled with React Navigation library.</p>
+            <p>It supports stack navigation, tabs, and drawers.</p>
+
+            <code>npm install @react-navigation/native</code>
+            <code>npm install react-native-screens</code>
+
+            <p>React Navigation is flexible and easy to integrate.</p>
+
+            <ul>
+                <li>Stack Navigator</li>
+                <li>Tab Navigator</li>
+                <li>Drawer Navigator</li>
+            </ul>
+        </section>
+
+        <!-- 6 -->
+        <section class="main-section" id="Using_APIs">
+            <header>Using APIs</header>
+
+            <p>React Native allows you to fetch remote data using fetch() or Axios.</p>
+            <p>Fetched data can be displayed in components using state.</p>
+
+            <code>
+{`fetch('https://api.example.com')
+   .then(res => res.json())
+   .then(data => console.log(data));`}
+            </code>
+
+            <p>React Native apps often pull data from cloud services.</p>
+
+            <ul>
+                <li>REST APIs</li>
+                <li>GraphQL</li>
+                <li>Local device storage</li>
+            </ul>
+        </section>
+
+    </main>
+
+</body>
+</html>
